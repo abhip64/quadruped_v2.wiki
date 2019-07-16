@@ -22,7 +22,9 @@
 
 ### [Body-Manipulation](Body-Manipulation)
 
-## [Simulation]
+## Simulation
+
+### [Introduction](Sim-Intro)
 
 ### [Code Structure](Code-Structure)
 
