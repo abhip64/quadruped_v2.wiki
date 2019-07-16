@@ -1,1 +1,4 @@
-h
+The idea of emulating walking organisms using mechanical constructions originated in the minds of humans about 200 years ago. From there on several ingenious minds have developed intricate mechanical systems for achieving this goal. But all of them faced a fundamental problem of control. A human operator's abilities could easily get saturated when trying to control all the joints of a legged robot at the same time. So the need for computers in control was quite evident.
+The robotics industry got new enthusiasm on legged robots with the work of Raibert. 
+
+I wouldn't want to bore you more with history as you will easily be able to obtain from other sources.
