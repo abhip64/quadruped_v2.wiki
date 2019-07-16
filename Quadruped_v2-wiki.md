@@ -1,2 +1,0 @@
-
-Quadruped_v2 wiki is meant as a detailed guide for anyone who wants to dive deep into quadrupedal locomotion strategies using statically stable gaits and also on setting up **ROS** and **GAZEBO** for developing their own simulations. Detailed documentation of the code will also be provided so that anyone can clone this repo and modify the code for their own use.
