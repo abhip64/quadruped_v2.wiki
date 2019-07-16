@@ -14,7 +14,7 @@
 
 #### [Gait Definition](Gait-Definition)
 
-#### [Crawl Gait](Crawl Gait)
+#### [Crawl Gait](Crawl-Gait)
 
 #### [Crab-Turning Gait](Crab-Turning-Gait)
 
