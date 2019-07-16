@@ -4,4 +4,4 @@
 
 #### [A Brief History](A-Brief-History)
 
-#### [Why Legged Robots?](Why-Legged-Robots-?)
+#### [Why Legged Robots?](Why-Legged-Robots)
