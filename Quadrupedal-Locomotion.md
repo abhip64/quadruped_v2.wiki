@@ -1,1 +1,1 @@
-s
+Quadruped is a legged robot with smallest number of legs that can achieve statically stable locomotion. Even though it has lower stability margin compared to hexapods or octapods, the lower number of legs makes it an easier target for control scheme and prototype development. We decided it would be a good entry point for us into the field of legged robots.
