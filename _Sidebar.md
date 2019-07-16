@@ -1,4 +1,7 @@
 # Quadruped v2.0
-### [Introduction](Quadruped v2.0 wiki) 
-### [A Brief History](A Brief History)
-### [Why Legged Robots?](Why Legged Robots?)
+
+#### [Introduction](Quadruped-v2.0-wiki) 
+
+#### [A Brief History](A-Brief-History)
+
+#### [Why Legged Robots?](Why-Legged-Robots?)
