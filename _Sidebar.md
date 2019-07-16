@@ -5,3 +5,7 @@
 #### [A Brief History](A-Brief-History)
 
 #### [Why Legged Robots?](Why-Legged-Robots)
+
+#### [Quadrupedal Locomotion](Quadrupedal-Locomotion)
+
+##### [Gait](Gait)
