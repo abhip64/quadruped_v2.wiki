@@ -1,0 +1,2 @@
+Gait should be a concise and effective way to store all the information relating to a locomotion cycle of a legged system.
+Gait holds all the information necessary to execute one complete locomotion cycle of a legged system. 
