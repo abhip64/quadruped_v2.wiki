@@ -1,2 +1,1 @@
-Gait should be a concise and effective way to store all the information relating to a locomotion cycle of a legged system.
-Gait holds all the information necessary to execute one complete locomotion cycle of a legged system. 
+As mentioned in the previous page, gait provides a description of the leg and body motions in a single locomotion cycle. Locomotion cycle here refers to the  A legged system can thus traverse a terrain by repeating a locomotion cycle defined by a suitable gait,
